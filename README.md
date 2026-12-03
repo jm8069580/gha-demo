@@ -9,7 +9,7 @@ El workflow `.github/workflows/ci.yml` se ejecuta en:
 - `push` a `main`
 - `pull_request`
 
-Pasos: checkout, setup Node 20, `npm ci`, `npm test`.
+Pasos: checkout, setup Node 24, `npm ci`, `npm test`.
 
 ## Ejecutar localmente
 
@@ -32,6 +32,6 @@ npm test
 
 ## Extensiones opcionales (si sobra tiempo)
 
-- **Matrix**: probar en Node 20 y 22.
+- **Matrix**: probar en Node 22 y 24.
 - **Lint**: agregar ESLint y un paso `npm run lint`.
 - **Cache**: ya está habilitado con `cache: npm` en `setup-node`.
